@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  api:
+    build: ./api
+    container_name: resume_api
+    ports:
+      - "8000:8000"
+
+  bot:
+    build: ./bot
+    container_name: resume_bot
+    env_file:
+      - example.env
+

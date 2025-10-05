@@ -1,0 +1,5 @@
+aiogram
+python-docx
+PyPDF2
+aiohttp
+dotenv
